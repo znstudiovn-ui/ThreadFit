@@ -786,7 +786,7 @@ MIT ライセンスの対象はコードです。AC03 の衣装、テクスチ�
 #stage{background:radial-gradient(ellipse at 47% 50%,#fffdf7 0,#f8f4ed 56%,#ebe4d8 112%);isolation:isolate}
 #field,#field canvas{position:absolute;width:100%;height:100%;inset:0;touch-action:none;cursor:grab}#field canvas{pointer-events:none}#field:active{cursor:grabbing}
 header,.status,nav,.pad,#views,footer,#inspect{position:absolute;display:flex;align-items:center}
-header{top:24px;left:26px;gap:12px}.seal{width:39px;height:45px;border:1px solid #ac523a;padding:3px;color:#a5462f;outline:1px solid #b96d51;outline-offset:-5px;font:700 24px/39px KaiTi,serif;text-align:center;border-radius:7px;transform:rotate(-4deg)}
+header{top:24px;left:26px;gap:12px}.static-garment-link{margin-left:18px;padding:7px 10px;border:1px solid #d8d0c3;border-radius:9px;background:#fffdf9;color:#247268;text-decoration:none;font:12px/1.4 "Segoe UI",sans-serif;letter-spacing:0}.static-garment-link:hover{background:#e4f1eb}.seal{width:39px;height:45px;border:1px solid #ac523a;padding:3px;color:#a5462f;outline:1px solid #b96d51;outline-offset:-5px;font:700 24px/39px KaiTi,serif;text-align:center;border-radius:7px;transform:rotate(-4deg)}
 h1,h2,p{margin:0}h1{font:700 24px/1.25 SimSun,serif;letter-spacing:.14em}small{font:12px/1.3 "Microsoft YaHei UI",sans-serif;color:#80786e;letter-spacing:.05em}
 .status{gap:10px;left:50%;top:28px;transform:translateX(-50%);padding:9px 16px;background:#fffdf9d9;border:1px solid #e4ddd3;border-radius:24px;white-space:nowrap;font:13px/1.4 "Segoe UI",sans-serif}
 i{width:7px;height:7px;border-radius:9px;background:#49897a;box-shadow:0 0 0 3px #4a8c7216}em{border-left:1px solid #ddd5cd;height:13px}#fps{font-weight:650;color:var(--a)}nav{right:20px;top:24px;gap:6px}
@@ -819,7 +819,7 @@ input[type=range]{width:100%;margin:10px 0 7px;accent-color:var(--a);cursor:poin
 <main>
 <div id="stage">
  <div id="field"><canvas id="floor"></canvas><canvas id="model"></canvas><canvas id="ink"></canvas></div>
- <header><div class="seal">衣</div><div><h1>衣袂风场</h1><small>THREADFIT &nbsp; / &nbsp; AC 03</small></div></header>
+ <header><div class="seal">衣</div><div><h1>衣袂风场</h1><small>THREADFIT &nbsp; / &nbsp; AC 03</small></div><a class="static-garment-link" href="static-garment.html">Static robe · view</a></header>
  <div class="status"><i></i><b id="action">站立</b><span id="speed">0.00 m/s</span><em></em><span id="fps" title="实际提交的画面帧率，物理按独立的 60 Hz 步长更新">— FPS</span></div>
  <nav><button id="pause" title="暂停或继续 P">Ⅱ　暂停</button><button id="next" title="暂停后向前一步 .">逐帧</button><button id="reset" title="回到原点 R，保留风场与开关">复位</button></nav>
  <div id="views"><button data-view="0">正</button><button data-view="1.570796">侧</button><button data-view="3.141593">背</button><button id="hem" title="靠近查看红衫前衣角">襟</button><button id="showForm" title="切换无头体模和鞋子">体</button><button id="whole" title="全身">全</button><span></span><button id="plus">＋</button><button id="minus">−</button><button id="full" title="全屏">⛶</button></div>
